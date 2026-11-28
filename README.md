@@ -6,7 +6,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" alt="Digvijay Singh. Full-stack developer and CS student in Kota, India. I build fast, friendly web apps end to end, and lately the systems underneath them, in plain Java. 12 live apps. Now building an HTTP server in Java. Open to internships." width="100%" />
+  <img src="./assets/hero-light.svg" alt="DIGVIJAY SINGH. Full-stack developer and CS student in Kota, India. I build fast, friendly web apps end to end, and lately the systems underneath them, in plain Java. 12 live apps. Now building an HTTP server in Java. Open to internships." width="100%" />
 </picture>
 
 <p align="center">
