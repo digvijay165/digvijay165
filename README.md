@@ -106,9 +106,9 @@
       <h3><a href="https://github.com/digvijay165/ai-human-assistant">Ai Human Assistant</a></h3>
       <p><i>No description yet.</i></p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Batchfile-0f172a?style=flat-square" alt="Batchfile" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
       </p>
       <p><sub>Created Dec 2026</sub></p>
       <a href="https://github.com/digvijay165/ai-human-assistant"><b>Source →</b></a>
