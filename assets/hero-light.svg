@@ -1,92 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="Digvijay Singh. Full-stack developer &amp; CS student. I build fast, friendly web apps end to end, and lately the systems underneath them, in plain Java. Kota, India, 12 live apps, now: an HTTP server in Java. Open to internships.">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#1f2328" stroke-opacity="0.04"/>
-    </pattern>
-    <radialGradient id="fade" cx="0.75" cy="0.35" r="0.75">
-      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
-    </radialGradient>
-    <mask id="gridmask"><rect width="1200" height="500" fill="url(#fade)"/></mask>
-    <clipPath id="card"><rect width="1200" height="500" rx="20"/></clipPath>
-    <radialGradient id="glow0" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#818cf8" stop-opacity="0.14"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.14"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="500" fill="url(#bg)"/>
-    <rect width="1200" height="500" fill="url(#grid)" mask="url(#gridmask)"/>
-    <circle cx="930" cy="230" r="420" fill="url(#glow0)"/>
-    <circle cx="40" cy="540" r="260" fill="url(#glow1)"/>
-    <rect x="20" y="0" width="1160" height="1" fill="url(#edge)"/>
-  </g>
-  <rect x="0.5" y="0.5" width="1199" height="499" rx="19.5" fill="none" stroke="#d0d7de"/>
-  <g transform="translate(64 64)">
-    <rect width="221" height="34" rx="17" fill="#1a7f37" fill-opacity="0.1" stroke="#1a7f37" stroke-opacity="0.4"/>
-    <circle cx="21" cy="17" r="4.5" fill="#1a7f37"/>
-    <circle cx="21" cy="17" r="4.5" fill="none" stroke="#1a7f37" stroke-width="2">
-      <animate attributeName="r" values="4.5;11" dur="1.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="36" y="22" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.2" fill="#1a7f37">OPEN TO INTERNSHIPS</text>
-  </g>
-  <defs>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#0891b2"/>
-    </linearGradient>
-  </defs>
-  <text x="60" y="184" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" fill="#1f2328" letter-spacing="-2.4">Digvijay Singh</text>
-  <text x="63" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="-0.4"><tspan fill="url(#ink)">Full-stack developer</tspan><tspan fill="#424a53" font-weight="600"> &amp; CS student</tspan></text>
-  <text x="64" y="288" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#656d76">I build fast, friendly web apps end to end, and</text>
-  <text x="64" y="320" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="20" fill="#656d76">lately the systems underneath them, in plain Java.</text>
-  <rect x="64" y="358" width="560" height="1" fill="#d0d7de"/>
-  <svg x="64" y="383" width="18" height="18" viewBox="0 0 24 24"><g fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></svg>
-  <text x="92" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#424a53">Kota, India</text>
-  <svg x="294" y="383" width="18" height="18" viewBox="0 0 24 24"><g fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></g></svg>
-  <text x="322" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#424a53">12 live apps</text>
-  <svg x="64" y="423" width="18" height="18" viewBox="0 0 24 24"><g fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-5-6-5M12 19h8"/></g></svg>
-  <text x="92" y="438" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#424a53">now: an HTTP server in Java</text>
-  <defs>
-    <clipPath id="editor"><rect x="676" y="78" width="460" height="344" rx="14"/></clipPath>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
-      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.12"/>
-    </filter>
-  </defs>
-  <rect x="676" y="78" width="460" height="344" rx="14" fill="#ffffff" filter="url(#shadow)"/>
-  <g clip-path="url(#editor)">
-    <rect x="676" y="78" width="460" height="42" fill="#f6f8fa"/>
-    <rect x="676" y="120" width="460" height="1" fill="#d0d7de"/>
-    <circle cx="698" cy="99" r="5.5" fill="#ff5f57"/><circle cx="716" cy="99" r="5.5" fill="#febc2e"/><circle cx="734" cy="99" r="5.5" fill="#28c840"/>
-    <rect x="762" y="120" width="130" height="2" fill="url(#ink)"/>
-    <text x="776" y="104" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#1f2328">digvijay.ts</text>
-    <text x="1116" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#656d76">TypeScript</text>
-  </g>
-  <rect x="676.5" y="78.5" width="459" height="343" rx="13.5" fill="none" stroke="#d0d7de"/>
-  <text x="716" y="158" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">1</text>
-  <text x="734" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#cf222e">const </tspan><tspan fill="#8250df">digvijay</tspan><tspan fill="#1f2328"> = {</tspan></text>
-  <text x="716" y="190" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">2</text>
-  <text x="734" y="190" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#0550ae">  role</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#0a3069">&quot;Full-stack dev&quot;</tspan><tspan fill="#1f2328">,</tspan></text>
-  <text x="716" y="222" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">3</text>
-  <text x="734" y="222" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#0550ae">  based</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#0a3069">&quot;Kota, India&quot;</tspan><tspan fill="#1f2328">,</tspan></text>
-  <text x="716" y="254" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">4</text>
-  <text x="734" y="254" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#0550ae">  stack</tspan><tspan fill="#1f2328">: [</tspan><tspan fill="#0a3069">&quot;React&quot;</tspan><tspan fill="#1f2328">, </tspan><tspan fill="#0a3069">&quot;Node&quot;</tspan><tspan fill="#1f2328">, </tspan><tspan fill="#0a3069">&quot;Java&quot;</tspan><tspan fill="#1f2328">],</tspan></text>
-  <text x="716" y="286" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">5</text>
-  <text x="734" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#0550ae">  liveApps</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#953800">12</tspan><tspan fill="#1f2328">,</tspan></text>
-  <text x="716" y="318" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">6</text>
-  <text x="734" y="318" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#0550ae">  building</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#0a3069">&quot;HTTP server&quot;</tspan><tspan fill="#1f2328">,</tspan></text>
-  <text x="716" y="350" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">7</text>
-  <text x="734" y="350" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#0550ae">  openTo</tspan><tspan fill="#1f2328">: </tspan><tspan fill="#0a3069">&quot;internships&quot;</tspan><tspan fill="#1f2328">,</tspan></text>
-  <text x="716" y="382" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#656d76" fill-opacity="0.7">8</text>
-  <text x="734" y="382" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#1f2328">};</tspan></text>
-  <rect x="758" y="367" width="9" height="19" fill="#4f46e5">
-    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
-  </rect>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 524" width="1200" height="524" role="img" aria-label="Digvijay Singh. Full-stack developer and CS student in Kota, India. I build web apps for everyday work in India: forms, billing, legal help and travel. And systems in plain Java. Open to internships. 13 live apps. Now building an AI assistant that fills forms by voice. Live right now: Himvoya, Travel planner, NyayMitra, Legal help, ResumeIQ, Resume checker, ForgeFlow, GST billing, Shelfspace, Book library, Terra Trust, Land records, Little Lantern, Café orders.">
+  <rect x="6" y="6" width="1194" height="518" rx="0" fill="#18181b"/>
+  <rect x="1.0" y="1.0" width="1192" height="516" rx="0" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
+  <circle cx="62" cy="74" r="6" fill="#15803d"/>
+  <circle cx="62" cy="74" r="6" fill="none" stroke="#15803d" stroke-width="2">
+    <animate attributeName="r" values="6;14" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="78" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#15803d">Open to internships</text>
+  <text x="52" y="184" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="92" font-weight="700" fill="#09090b" letter-spacing="-2">Digvijay Singh</text>
+  <rect x="56" y="206" width="96" height="8" fill="#2563eb"/>
+  <text x="56" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="22" font-weight="600" fill="#09090b">Full-stack developer and CS student in Kota, India</text>
+  <text x="56" y="298" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="19" fill="#52525b">I build web apps for everyday work in India: forms,</text>
+  <text x="56" y="328" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="19" fill="#52525b">billing, legal help and travel. And systems in plain Java.</text>
+  <text x="56" y="380" font-family="'Nirmala UI', 'Kohinoor Devanagari', 'Devanagari Sangam MN', 'Noto Sans Devanagari', 'Mangal', sans-serif" font-size="20" font-weight="600" fill="#3f3f46">हिंदी और अंग्रेज़ी, दोनों में चलने वाले ऐप।</text>
+  <rect x="56" y="414" width="560" height="2" fill="#d4d4d8"/>
+  <svg x="56" y="438" width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></svg>
+  <text x="86" y="454" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#3f3f46">Kota, Rajasthan</text>
+  <svg x="256" y="438" width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></g></svg>
+  <text x="286" y="454" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#3f3f46">13 live apps</text>
+  <text x="56" y="494" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#52525b">Now building an AI assistant that fills forms by voice</text>
+  <rect x="696" y="54" width="438" height="416" rx="0" fill="#2563eb"/>
+  <rect x="691.0" y="49.0" width="436" height="414" rx="0" fill="#f4f4f5" stroke="#18181b" stroke-width="2"/>
+  <text x="714" y="94" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#09090b">Live right now</text>
+  <text x="1104" y="94" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="15" fill="#52525b">13 apps, 7 shown</text>
+  <rect x="692" y="114" width="434" height="2" fill="#18181b"/>
+  <rect x="714" y="143" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="154" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">Himvoya</text>
+  <text x="886" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Travel planner</text>
+  <text x="1104" y="154" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">onrender.com</text>
+  <rect x="714" y="170" width="390" height="1" fill="#d4d4d8"/>
+  <rect x="714" y="189" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="200" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">NyayMitra</text>
+  <text x="886" y="200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Legal help</text>
+  <text x="1104" y="200" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">workers.dev</text>
+  <rect x="714" y="216" width="390" height="1" fill="#d4d4d8"/>
+  <rect x="714" y="235" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="246" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">ResumeIQ</text>
+  <text x="886" y="246" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Resume checker</text>
+  <text x="1104" y="246" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">workers.dev</text>
+  <rect x="714" y="262" width="390" height="1" fill="#d4d4d8"/>
+  <rect x="714" y="281" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="292" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">ForgeFlow</text>
+  <text x="886" y="292" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">GST billing</text>
+  <text x="1104" y="292" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">pages.dev</text>
+  <rect x="714" y="308" width="390" height="1" fill="#d4d4d8"/>
+  <rect x="714" y="327" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="338" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">Shelfspace</text>
+  <text x="886" y="338" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Book library</text>
+  <text x="1104" y="338" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">vercel.app</text>
+  <rect x="714" y="354" width="390" height="1" fill="#d4d4d8"/>
+  <rect x="714" y="373" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="384" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">Terra Trust</text>
+  <text x="886" y="384" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Land records</text>
+  <text x="1104" y="384" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">onrender.com</text>
+  <rect x="714" y="400" width="390" height="1" fill="#d4d4d8"/>
+  <rect x="714" y="419" width="10" height="10" fill="#15803d"/>
+  <text x="736" y="430" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">Little Lantern</text>
+  <text x="886" y="430" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Café orders</text>
+  <text x="1104" y="430" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">onrender.com</text>
 </svg>

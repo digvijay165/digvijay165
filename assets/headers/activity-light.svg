@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="04. Activity: redrawn every day">
-  <text x="2" y="58" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" fill="#4f46e5" letter-spacing="1">04</text>
-  <text x="40" y="60" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#1f2328" letter-spacing="-0.9">Activity</text>
-  <text x="1198" y="58" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#656d76">redrawn every day</text>
-  <rect x="0" y="82" width="1200" height="1" fill="#d0d7de"/>
-  <rect x="0" y="81" width="72" height="3" rx="1.5" fill="#4f46e5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-label="Activity. Redrawn every day">
+  <rect x="0" y="16" width="14" height="48" fill="#2563eb"/>
+  <text x="30" y="60" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="46" font-weight="700" fill="#09090b" letter-spacing="-0.5">Activity</text>
+  <text x="1200" y="58" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#52525b">Redrawn every day</text>
+  <rect x="0" y="82" width="1200" height="2" fill="#09090b"/>
 </svg>

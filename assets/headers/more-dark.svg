@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="02. More projects: web apps, Python, C++ and DSA">
-  <text x="2" y="58" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" fill="#a5b4fc" letter-spacing="1">02</text>
-  <text x="40" y="60" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" fill="#f0f6fc" letter-spacing="-0.9">More projects</text>
-  <text x="1198" y="58" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#8b949e">web apps, Python, C++ and DSA</text>
-  <rect x="0" y="82" width="1200" height="1" fill="#30363d"/>
-  <rect x="0" y="81" width="72" height="3" rx="1.5" fill="#a5b4fc"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 92" width="1200" height="92" role="img" aria-label="More projects. Web apps, Python, C++ and DSA">
+  <rect x="0" y="16" width="14" height="48" fill="#60a5fa"/>
+  <text x="30" y="60" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="46" font-weight="700" fill="#fafafa" letter-spacing="-0.5">More projects</text>
+  <text x="1200" y="58" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#a1a1aa">Web apps, Python, C++ and DSA</text>
+  <rect x="0" y="82" width="1200" height="2" fill="#fafafa"/>
 </svg>

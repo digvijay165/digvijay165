@@ -24,30 +24,30 @@ SKIP_LANGUAGES = {"Batchfile", "Dockerfile", "PLpgSQL"}  # build/config files, n
 # Colours match the other tiles drawn by build_design.py.
 THEMES = {
     "dark": {
-        "bg": ("#161b22", "#0d1117"),
-        "glow": "#6366f1",
+        "bg": ("#18181b", "#18181b"),
+        "glow": "#2563eb",
         "dots": "#ffffff",
-        "border": "#30363d",
-        "tile": "#21262d", "tile_opacity": "0.6",
-        "primary": "#f0f6fc",
-        "secondary": "#c9d1d9",
-        "muted": "#8b949e",
-        "accent": "#a5b4fc",
-        "track": "#21262d",
-        "rule": "#21262d",
+        "border": "#52525b",
+        "tile": "#111113", "tile_opacity": "1",
+        "primary": "#fafafa",
+        "secondary": "#d4d4d8",
+        "muted": "#a1a1aa",
+        "accent": "#60a5fa",
+        "track": "#27272a",
+        "rule": "#3f3f46",
     },
     "light": {
-        "bg": ("#ffffff", "#f6f8fa"),
-        "glow": "#818cf8",
-        "dots": "#1f2328",
-        "border": "#d0d7de",
-        "tile": "#f6f8fa", "tile_opacity": "1",
-        "primary": "#1f2328",
-        "secondary": "#424a53",
-        "muted": "#656d76",
-        "accent": "#4f46e5",
-        "track": "#eaeef2",
-        "rule": "#eaeef2",
+        "bg": ("#ffffff", "#ffffff"),
+        "glow": "#2563eb",
+        "dots": "#18181b",
+        "border": "#18181b",
+        "tile": "#f4f4f5", "tile_opacity": "1",
+        "primary": "#09090b",
+        "secondary": "#3f3f46",
+        "muted": "#52525b",
+        "accent": "#2563eb",
+        "track": "#e4e4e7",
+        "rule": "#d4d4d8",
     },
 }
 
@@ -185,13 +185,13 @@ def card(theme, data, solved, now):
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="{t["glow"]}" stop-opacity="0.16"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="card"><rect width="1200" height="410" rx="20"/></clipPath>
+    <clipPath id="card"><rect width="1200" height="410" rx="0"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
     <rect width="1200" height="410" fill="url(#bg)"/>
-    <circle cx="1080" cy="0" r="320" fill="url(#glow)"/>
+    
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="409" rx="19.5" fill="none" stroke="{t["border"]}"/>''')
+  <rect x="0.5" y="0.5" width="1199" height="409" rx="0" fill="none" stroke="{t["border"]}" stroke-width="2"/>''')
 
     add(f'  <text x="56" y="62" font-family="{MONO}" font-size="16" fill="{t["accent"]}">~/{USER} '
         f'<tspan fill="{t["muted"]}">$ git log --stat</tspan></text>')
@@ -208,9 +208,9 @@ def card(theme, data, solved, now):
     tile_w, gap, x0 = 162, 12, 56
     for i, (value, label, detail) in enumerate(tiles):
         x = x0 + i * (tile_w + gap)
-        add(f'  <rect x="{x}" y="88" width="{tile_w}" height="100" rx="12" fill="{t["tile"]}" '
+        add(f'  <rect x="{x}" y="88" width="{tile_w}" height="100" rx="0" fill="{t["tile"]}" '
             f'fill-opacity="{t["tile_opacity"]}" stroke="{t["border"]}"/>')
-        add(f'  <text x="{x + 18}" y="130" font-family="{SANS}" font-size="34" font-weight="700" '
+        add(f'  <text x="{x + 18}" y="130" font-family="Bahnschrift, 'DIN Alternate', {SANS}" font-size="36" font-weight="700" '
             f'fill="{t["primary"]}">{esc(value)}</text>')
         add(f'  <text x="{x + 18}" y="154" font-family="{SANS}" font-size="14" fill="{t["secondary"]}">'
             f'{esc(label)}</text>')
