@@ -119,30 +119,6 @@
       <a href="https://little-lantern-cafe.resumeiq.workers.dev"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/little-lantern-cafe"><b>Source →</b></a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/digvijay165/ai-human-assistant">Ai Human Assistant</a></h3>
-      <p>AI assistant you talk to on a video call in Hindi or English: it fills web forms on a live screen, writes documents, scans IDs, checks fraud messages and reads pages aloud, always asking before submitting</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-      </p>
-      <p><sub>Created Dec 2026</sub></p>
-      <a href="https://github.com/digvijay165/ai-human-assistant"><b>Source →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/digvijay165/nyaymitra">Nyaymitra</a></h3>
-      <p>Free legal-help website for India: certificates, affidavits, stamp duty, notaries and legal aid in 10 Indian languages</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
-      </p>
-      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
-      <a href="https://nyaymitra.resumeiq.workers.dev"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/nyaymitra"><b>Source →</b></a>
-    </td>
-  </tr>
 </table>
 
 <p align="center">
