@@ -103,8 +103,32 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/digvijay-singh-portfolio">Digvijay Singh Portfolio</a></h3>
+      <p>Portfolio of Digvijay Singh, B.Tech AI &amp; Data Science student at RTU Kota. Plain HTML, CSS and JS.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
+      </p>
+      <p><sub>Created Dec 2026</sub></p>
+      <a href="https://digvijay165.github.io/digvijay-singh-portfolio/"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/digvijay-singh-portfolio"><b>Source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/little-lantern-cafe">Little Lantern Cafe</a></h3>
+      <p>☕ Neighbourhood café website: photo menu, opening hours, map and order-ahead pickup with a staff board. React + Express on Cloudflare Workers, Neon Postgres.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      </p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
+      <a href="https://little-lantern-cafe.resumeiq.workers.dev"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/little-lantern-cafe"><b>Source →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/digvijay165/ai-human-assistant">Ai Human Assistant</a></h3>
-      <p><i>No description yet.</i></p>
+      <p>AI assistant you talk to on a video call in Hindi or English: it fills web forms on a live screen, writes documents, scans IDs, checks fraud messages and reads pages aloud, always asking before submitting</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -121,23 +145,9 @@
         <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
       </p>
-      <p><sub>Created Dec 2026</sub></p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
       <a href="https://nyaymitra.resumeiq.workers.dev"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/nyaymitra"><b>Source →</b></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/digvijay165/Science-law">Science law</a></h3>
-      <p><i>No description yet.</i></p>
-      <p>
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Dockerfile-0f172a?style=flat-square" alt="Dockerfile" />
-      </p>
-      <p><sub>Created Dec 2026</sub></p>
-      <a href="https://digvijay165.github.io/Science-law/"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/Science-law"><b>Source →</b></a>
-    </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
