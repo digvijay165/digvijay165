@@ -104,7 +104,7 @@
         <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
       </p>
-      <p><sub>Created Dec 2026</sub></p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
       <a href="https://digvijay165.github.io/digvijay-singh-portfolio/"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/digvijay-singh-portfolio"><b>Source →</b></a>
     </td>
     <td width="50%" valign="top">
