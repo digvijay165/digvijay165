@@ -97,6 +97,49 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/The-Java-Series">The Java Series</a></h3>
+      <p>The Java Series: systems built from scratch in plain Java: a Redis-compatible server, and more to come. No frameworks, real tests and benchmarks.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      </p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
+      <a href="https://github.com/digvijay165/The-Java-Series"><b>Source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/The-CPP-Series">The CPP Series</a></h3>
+      <p>The C++ Series: 24 C++ programs from ten assignments: loops, strings, functions, classes, overloading, inheritance, destructors, exceptions, file handling, pointers and the STL.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+      </p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
+      <a href="https://github.com/digvijay165/The-CPP-Series"><b>Source →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/The-Python-Series">The Python Series</a></h3>
+      <p>Nine Python projects in one place: basics, Tkinter, PostgreSQL, Flask, Django REST, web scraping, OpenCV, Selenium and a socket chat app.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      </p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
+      <a href="https://github.com/digvijay165/The-Python-Series"><b>Source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/himvoya">Himvoya</a></h3>
+      <p>Plan India the scenic way: 92 hand-written guides, 30 Himalayan treks, live weather and a day-by-day trip planner. React + Cloudflare Workers + D1.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
+      </p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
+      <a href="https://himvoya.resumeiq.workers.dev"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/himvoya"><b>Source →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/digvijay165/digvijay-singh-portfolio">Digvijay Singh Portfolio</a></h3>
       <p>Portfolio of Digvijay Singh, B.Tech AI &amp; Data Science student at RTU Kota. Plain HTML, CSS and JS.</p>
       <p>
