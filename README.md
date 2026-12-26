@@ -97,6 +97,30 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/bookstore-reader-cloudflare">Bookstore Reader Cloudflare</a></h3>
+      <p>Online bookstore with a free e-reader for classics and comics. Express and SQLite on Cloudflare Workers.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      </p>
+      <p><sub>Created Dec 2026 &nbsp;·&nbsp; ★ 1</sub></p>
+      <a href="https://bookstore-reader.resumeiq.workers.dev"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/bookstore-reader-cloudflare"><b>Source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/freelance-portfolio">Freelance Portfolio</a></h3>
+      <p>Freelance portfolio: websites, online ordering and billing tools for small businesses.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
+      </p>
+      <p><sub>Created Dec 2026</sub></p>
+      <a href="https://digvijay165.github.io/freelance-portfolio/"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/freelance-portfolio"><b>Source →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/digvijay165/The-Java-Series">The Java Series</a></h3>
       <p>The Java Series: systems built from scratch in plain Java: a Redis-compatible server, and more to come. No frameworks, real tests and benchmarks.</p>
       <p>
