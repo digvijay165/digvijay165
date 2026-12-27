@@ -95,6 +95,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/cpp-assignments">Cpp Assignments</a></h3>
+      <p>Moved to The-CPP-Series</p>
+      <p>
+        
+      </p>
+      <p><sub>Created Dec 2026</sub></p>
+      <a href="https://github.com/digvijay165/The-CPP-Series"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/cpp-assignments"><b>Source →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/digvijay165/digvijay165.github.io">Digvijay165.Github.Io</a></h3>
+      <p>Redirects from old project links to their current pages.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      </p>
+      <p><sub>Created Dec 2026</sub></p>
+      <a href="https://digvijay165.github.io/digvijay165.github.io/"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/digvijay165/digvijay165.github.io"><b>Source →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/digvijay165/freelance-portfolio">Freelance Portfolio</a></h3>
       <p>Freelance portfolio: websites, online ordering and billing tools for small businesses.</p>
       <p>
