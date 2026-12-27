@@ -16,44 +16,19 @@ import urllib.request
 USER = "digvijay165"
 LEETCODE_USER = "DIGVIJAY5360"
 TOP_LANGUAGES = 6          # rows in the languages panel; the rest fold into "Other"
-RECENT_REPOS = 4           # rows in the "Recently pushed" list
-EXCLUDE = {"digvijay165", "priv"}                        # repos never listed
+RECENT_REPOS = 6           # rows in the "Recently pushed" list
+EXCLUDE = {"digvijay165", "digvijay165.github.io", "cpp-assignments", "priv"}  # repos never listed
 SKIP_LANGUAGES = {"Batchfile", "Dockerfile", "PLpgSQL"}  # build/config files, not code I write
 # ---------------------------------------------------------------------------
 
-# Colours match the other tiles drawn by build_design.py.
+# Colours match the header drawn by build_design.py.
 THEMES = {
-    "dark": {
-        "bg": ("#18181b", "#18181b"),
-        "glow": "#2563eb",
-        "dots": "#ffffff",
-        "border": "#52525b",
-        "tile": "#111113", "tile_opacity": "1",
-        "primary": "#fafafa",
-        "secondary": "#d4d4d8",
-        "muted": "#a1a1aa",
-        "accent": "#60a5fa",
-        "track": "#27272a",
-        "rule": "#3f3f46",
-    },
-    "light": {
-        "bg": ("#ffffff", "#ffffff"),
-        "glow": "#2563eb",
-        "dots": "#18181b",
-        "border": "#18181b",
-        "tile": "#f4f4f5", "tile_opacity": "1",
-        "primary": "#09090b",
-        "secondary": "#3f3f46",
-        "muted": "#52525b",
-        "accent": "#2563eb",
-        "track": "#e4e4e7",
-        "rule": "#d4d4d8",
-    },
+    "dark": {"bg": "#151b23", "border": "#3d444d", "primary": "#f0f6fc", "muted": "#9198a1",
+             "accent": "#4493f8", "track": "#2a313c"},
+    "light": {"bg": "#f6f8fa", "border": "#d1d9e0", "primary": "#1f2328", "muted": "#59636e",
+              "accent": "#0969da", "track": "#d1d9e0"},
 }
-
-SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif"
-NUMBERS = f"Bahnschrift, 'DIN Alternate', {SANS}"
-MONO = "ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
+SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif"
 
 
 def graphql(query, **variables):
@@ -165,92 +140,50 @@ def card(theme, data, solved, now):
     contributions = data["contributionsCollection"]["contributionCalendar"]["totalContributions"]
     commits = data["contributionsCollection"]["totalCommitContributions"]
     merged = data["pullRequests"]["totalCount"]
-    if solved:
-        last_tile = (f"{solved['All']:,}", "LeetCode solved",
-                     f"{solved['Easy']}E · {solved['Medium']}M · {solved['Hard']}H")
-        last_label = f"{solved['All']} LeetCode problems solved"
-    else:
-        last_tile = (f"{repos['totalCount']:,}", "repositories", "public")
-        last_label = f"{repos['totalCount']} public repositories"
+    stats = [
+        (f"{contributions:,}", "contributions, last year"),
+        (f"{commits:,}", "commits, last year"),
+        (f"{merged:,}", "pull requests merged"),
+        (f"{solved['All']:,}", "LeetCode solved") if solved
+        else (f"{repos['totalCount']:,}", "public repositories"),
+    ]
 
+    w, left, right = 1200, 48, 1152
+    row, top = 40, 232
+    h = top + row * max(len(langs), len(recent)) + 22
+    label = (f"GitHub activity for {USER}: " + ", ".join(f"{value} {name}" for value, name in stats)
+             + ". Top languages: " + ", ".join(f"{name} {share:.0%}" for name, share in langs) + ".")
     out = []
     add = out.append
-    add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" '
-        f'role="img" aria-label="GitHub activity for {USER}: {contributions} contributions and {commits} commits '
-        f'in the last year, {merged} pull requests merged, {last_label}. '
-        f'Top languages: {esc(", ".join(f"{n} {p:.0%}" for n, p in langs))}.">')
-    add(f'''  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="{t["bg"][0]}"/><stop offset="1" stop-color="{t["bg"][1]}"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="{t["glow"]}" stop-opacity="0.16"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="card"><rect width="1200" height="410" rx="0"/></clipPath>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="410" fill="url(#bg)"/>
-    
-  </g>
-  <rect x="0.5" y="0.5" width="1199" height="409" rx="0" fill="none" stroke="{t["border"]}" stroke-width="2"/>''')
+    add(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
+        f'role="img" aria-label="{esc(label)}" font-family="{SANS}">')
+    add(f'  <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="16" fill="{t["bg"]}" '
+        f'stroke="{t["border"]}" stroke-width="1.5"/>')
 
-    add(f'  <text x="56" y="62" font-family="{MONO}" font-size="16" fill="{t["accent"]}">~/{USER} '
-        f'<tspan fill="{t["muted"]}">$ git log --stat</tspan></text>')
-    add(f'  <text x="1144" y="62" text-anchor="end" font-family="{SANS}" font-size="13" fill="{t["muted"]}">'
-        f'Updated {now.day} {now.strftime("%b %Y")}</text>')
-
-    # Stat tiles
-    tiles = [
-        (f"{contributions:,}", "contributions", "in the last year"),
-        (f"{commits:,}", "commits", "in the last year"),
-        (f"{merged:,}", "pull requests", "merged"),
-        last_tile,
-    ]
-    tile_w, gap, x0 = 162, 12, 56
-    for i, (value, label, detail) in enumerate(tiles):
-        x = x0 + i * (tile_w + gap)
-        add(f'  <rect x="{x}" y="88" width="{tile_w}" height="100" rx="0" fill="{t["tile"]}" '
-            f'fill-opacity="{t["tile_opacity"]}" stroke="{t["border"]}"/>')
-        add(f'  <text x="{x + 18}" y="130" font-family="{NUMBERS}" font-size="36" font-weight="700" '
-            f'fill="{t["primary"]}">{esc(value)}</text>')
-        add(f'  <text x="{x + 18}" y="154" font-family="{SANS}" font-size="14" fill="{t["secondary"]}">'
-            f'{esc(label)}</text>')
-        add(f'  <text x="{x + 18}" y="172" font-family="{SANS}" font-size="12" fill="{t["muted"]}">'
-            f'{esc(detail)}</text>')
+    for i, (value, name) in enumerate(stats):
+        x = left + i * 282
+        add(f'  <text x="{x}" y="80" font-size="44" font-weight="700" fill="{t["primary"]}">{esc(value)}</text>')
+        add(f'  <text x="{x}" y="112" font-size="20" fill="{t["muted"]}">{esc(name)}</text>')
+    add(f'  <path d="M{left} 144H{right}" stroke="{t["border"]}" stroke-width="1.5"/>')
 
     # Recently pushed repositories
-    left, right = 56, 740
-    add(f'  <text x="{left}" y="230" font-family="{SANS}" font-size="15" font-weight="600" '
-        f'fill="{t["primary"]}">Recently pushed</text>')
-    y = 262
-    for repo in recent:
-        language = repo["primaryLanguage"]["name"] if repo["primaryLanguage"] else ""
-        add(f'  <circle cx="{left + 5}" cy="{y - 5}" r="4" fill="{t["accent"]}"/>')
-        add(f'  <text x="{left + 20}" y="{y}" font-family="{SANS}" font-size="15" font-weight="600" '
-            f'fill="{t["primary"]}">{esc(repo["name"])}'
-            + (f'<tspan font-weight="400" fill="{t["muted"]}">  ·  {esc(language)}</tspan>' if language else "")
-            + "</text>")
-        add(f'  <text x="{right}" y="{y}" text-anchor="end" font-family="{SANS}" font-size="13" '
-            f'fill="{t["muted"]}">{ago(repo["pushedAt"], now)}</text>')
-        y += 36
-        if repo is not recent[-1]:
-            add(f'  <line x1="{left}" y1="{y - 18.5}" x2="{right}" y2="{y - 18.5}" stroke="{t["rule"]}"/>')
+    edge = 610
+    add(f'  <text x="{left}" y="190" font-size="21" font-weight="600" fill="{t["primary"]}">Recently pushed</text>')
+    for i, repo in enumerate(recent):
+        y = top + i * row
+        add(f'  <text x="{left}" y="{y}" font-size="20" fill="{t["primary"]}">{esc(repo["name"])}</text>')
+        add(f'  <text x="{edge}" y="{y}" text-anchor="end" font-size="18" fill="{t["muted"]}">'
+            f'{ago(repo["pushedAt"], now)}</text>')
 
-    # Top languages: share of all code in public repos, one row each
-    px, pw = 800, 344
-    add(f'  <text x="{px}" y="108" font-family="{SANS}" font-size="15" font-weight="600" '
-        f'fill="{t["primary"]}">Top languages</text>')
-    add(f'  <text x="{px + pw}" y="108" text-anchor="end" font-family="{SANS}" font-size="13" '
-        f'fill="{t["muted"]}">share of code</text>')
-    y, last = 142, 362
-    step = (last - y) / (len(langs) - 1) if len(langs) > 1 else 0
-    for name, share in langs:
-        add(f'  <text x="{px}" y="{y:.1f}" font-family="{SANS}" font-size="14" fill="{t["secondary"]}">{esc(name)}</text>')
-        add(f'  <text x="{px + pw}" y="{y:.1f}" text-anchor="end" font-family="{SANS}" font-size="14" '
-            f'font-weight="600" fill="{t["primary"]}">{share * 100:.1f}%</text>')
-        add(f'  <rect x="{px}" y="{y + 8:.1f}" width="{pw}" height="6" rx="3" fill="{t["track"]}"/>')
-        add(f'  <rect x="{px}" y="{y + 8:.1f}" width="{max(6, share * pw):.1f}" height="6" rx="3" fill="{t["accent"]}"/>')
-        y += step
+    # Top languages: share of all code in public repos
+    px, bar, bar_w = 680, 830, 230
+    add(f'  <text x="{px}" y="190" font-size="21" font-weight="600" fill="{t["primary"]}">Languages, by share of code</text>')
+    for i, (name, share) in enumerate(langs):
+        y = top + i * row
+        add(f'  <text x="{px}" y="{y}" font-size="20" fill="{t["primary"]}">{esc(name)}</text>')
+        add(f'  <rect x="{bar}" y="{y - 11}" width="{bar_w}" height="8" rx="4" fill="{t["track"]}"/>')
+        add(f'  <rect x="{bar}" y="{y - 11}" width="{max(8, share * bar_w):.1f}" height="8" rx="4" fill="{t["accent"]}"/>')
+        add(f'  <text x="{right}" y="{y}" text-anchor="end" font-size="18" fill="{t["muted"]}">{share * 100:.1f}%</text>')
 
     add("</svg>")
     return "\n".join(out) + "\n"
