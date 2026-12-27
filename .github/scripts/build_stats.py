@@ -52,6 +52,7 @@ THEMES = {
 }
 
 SANS = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif"
+NUMBERS = f"Bahnschrift, 'DIN Alternate', {SANS}"
 MONO = "ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace"
 
 
@@ -210,7 +211,7 @@ def card(theme, data, solved, now):
         x = x0 + i * (tile_w + gap)
         add(f'  <rect x="{x}" y="88" width="{tile_w}" height="100" rx="0" fill="{t["tile"]}" '
             f'fill-opacity="{t["tile_opacity"]}" stroke="{t["border"]}"/>')
-        add(f'  <text x="{x + 18}" y="130" font-family="Bahnschrift, 'DIN Alternate', {SANS}" font-size="36" font-weight="700" '
+        add(f'  <text x="{x + 18}" y="130" font-family="{NUMBERS}" font-size="36" font-weight="700" '
             f'fill="{t["primary"]}">{esc(value)}</text>')
         add(f'  <text x="{x + 18}" y="154" font-family="{SANS}" font-size="14" fill="{t["secondary"]}">'
             f'{esc(label)}</text>')

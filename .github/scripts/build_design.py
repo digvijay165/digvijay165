@@ -25,16 +25,16 @@ HINDI = "हिंदी और अंग्रेज़ी, दोनों म
 STATUS = "Open to internships"
 NOW = "Now building an AI assistant that fills forms by voice"
 EMAIL = "digvijaysingh5360@gmail.com"
-LIVE_COUNT = 13
+LIVE_COUNT = 10
 
 LIVE = [  # the board in the hero: name, what it does, where it runs
-    ("Himvoya", "Travel planner", "onrender.com"),
+    ("Himvoya", "Travel planner", "workers.dev"),
     ("NyayMitra", "Legal help", "workers.dev"),
     ("ResumeIQ", "Resume checker", "workers.dev"),
     ("ForgeFlow", "GST billing", "pages.dev"),
     ("Shelfspace", "Book library", "vercel.app"),
     ("Terra Trust", "Land records", "onrender.com"),
-    ("Little Lantern", "Café orders", "onrender.com"),
+    ("Little Lantern", "Café orders", "workers.dev"),
 ]
 
 BUTTONS = [  # name, label, icon, icon colour (dark, light), primary
@@ -69,8 +69,8 @@ PROJECTS = [  # slug, image, title, description, tags, status
      "Free legal help for India: certificates, affidavits, stamp duty, notaries and legal aid, step by step in 10 Indian languages.",
      ["HTML", "CSS", "JavaScript", "Cloudflare"], "Live"),
     ("himvoya", "himvoya.webp", "Himvoya",
-     "India-first travel planner: 106 destination guides, 30 Himalayan treks, live weather and a day-by-day trip planner.",
-     ["React", "TypeScript", "Express", "SQLite"], "Live"),
+     "India-first travel planner: 92 hand-written guides, 30 Himalayan treks, live weather and a day-by-day trip planner.",
+     ["React", "TypeScript", "Cloudflare D1"], "Live"),
     ("resumeiq", "resumeiq.webp", "ResumeIQ",
      "Resume analyzer and builder: an explainable score, ATS checks, job matching, skill gaps and a learning roadmap.",
      ["React", "TypeScript", "Vite", "Cloudflare"], "Live"),

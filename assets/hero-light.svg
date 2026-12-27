@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 524" width="1200" height="524" role="img" aria-label="Digvijay Singh. Full-stack developer and CS student in Kota, India. I build web apps for everyday work in India: forms, billing, legal help and travel. And systems in plain Java. Open to internships. 13 live apps. Now building an AI assistant that fills forms by voice. Live right now: Himvoya, Travel planner, NyayMitra, Legal help, ResumeIQ, Resume checker, ForgeFlow, GST billing, Shelfspace, Book library, Terra Trust, Land records, Little Lantern, Café orders.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 524" width="1200" height="524" role="img" aria-label="Digvijay Singh. Full-stack developer and CS student in Kota, India. I build web apps for everyday work in India: forms, billing, legal help and travel. And systems in plain Java. Open to internships. 10 live apps. Now building an AI assistant that fills forms by voice. Live right now: Himvoya, Travel planner, NyayMitra, Legal help, ResumeIQ, Resume checker, ForgeFlow, GST billing, Shelfspace, Book library, Terra Trust, Land records, Little Lantern, Café orders.">
   <rect x="6" y="6" width="1194" height="518" rx="0" fill="#18181b"/>
   <rect x="1.0" y="1.0" width="1192" height="516" rx="0" fill="#ffffff" stroke="#18181b" stroke-width="2"/>
   <circle cx="62" cy="74" r="6" fill="#15803d"/>
@@ -17,17 +17,17 @@
   <svg x="56" y="438" width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></svg>
   <text x="86" y="454" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#3f3f46">Kota, Rajasthan</text>
   <svg x="256" y="438" width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></g></svg>
-  <text x="286" y="454" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#3f3f46">13 live apps</text>
+  <text x="286" y="454" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#3f3f46">10 live apps</text>
   <text x="56" y="494" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17" fill="#52525b">Now building an AI assistant that fills forms by voice</text>
   <rect x="696" y="54" width="438" height="416" rx="0" fill="#2563eb"/>
   <rect x="691.0" y="49.0" width="436" height="414" rx="0" fill="#f4f4f5" stroke="#18181b" stroke-width="2"/>
   <text x="714" y="94" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#09090b">Live right now</text>
-  <text x="1104" y="94" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="15" fill="#52525b">13 apps, 7 shown</text>
+  <text x="1104" y="94" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="15" fill="#52525b">10 apps, 7 shown</text>
   <rect x="692" y="114" width="434" height="2" fill="#18181b"/>
   <rect x="714" y="143" width="10" height="10" fill="#15803d"/>
   <text x="736" y="154" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">Himvoya</text>
   <text x="886" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Travel planner</text>
-  <text x="1104" y="154" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">onrender.com</text>
+  <text x="1104" y="154" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">workers.dev</text>
   <rect x="714" y="170" width="390" height="1" fill="#d4d4d8"/>
   <rect x="714" y="189" width="10" height="10" fill="#15803d"/>
   <text x="736" y="200" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">NyayMitra</text>
@@ -57,5 +57,5 @@
   <rect x="714" y="419" width="10" height="10" fill="#15803d"/>
   <text x="736" y="430" font-family="Bahnschrift, 'DIN Alternate', 'DIN Condensed', 'Roboto Condensed', 'Arial Narrow', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#09090b">Little Lantern</text>
   <text x="886" y="430" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16" fill="#3f3f46">Café orders</text>
-  <text x="1104" y="430" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">onrender.com</text>
+  <text x="1104" y="430" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="14" fill="#52525b">workers.dev</text>
 </svg>

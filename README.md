@@ -4,10 +4,10 @@
   by .github/scripts/build_stats.py. Each tile follows the visitor's light or dark theme.
 -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><img src="./assets/hero-light.svg" alt="Digvijay Singh. Full-stack developer and CS student in Kota, India. I build web apps for everyday work in India: forms, billing, legal help and travel, and systems in plain Java. Open to internships. 13 live apps. Now building an AI assistant that fills forms by voice. Live right now: Himvoya, NyayMitra, ResumeIQ, ForgeFlow, Shelfspace, Terra Trust and Little Lantern." width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><img src="./assets/hero-light.svg" alt="Digvijay Singh. Full-stack developer and CS student in Kota, India. I build web apps for everyday work in India: forms, billing, legal help and travel, and systems in plain Java. Open to internships. 10 live apps. Now building an AI assistant that fills forms by voice. Live right now: Himvoya, NyayMitra, ResumeIQ, ForgeFlow, Shelfspace, Terra Trust and Little Lantern." width="100%" /></picture>
 
 <p>
-  <a href="https://digvijay165.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg" /><img src="./assets/buttons/portfolio-light.svg" alt="Portfolio" height="40" /></picture></a>
+  <a href="https://digvijay165.github.io/digvijay-singh-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg" /><img src="./assets/buttons/portfolio-light.svg" alt="Portfolio" height="40" /></picture></a>
   <a href="mailto:digvijaysingh5360@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg" /><img src="./assets/buttons/email-light.svg" alt="Email" height="40" /></picture></a>
   <a href="https://www.linkedin.com/in/digvijay-singh-a188b1382/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg" /><img src="./assets/buttons/linkedin-light.svg" alt="LinkedIn" height="40" /></picture></a>
   <a href="https://leetcode.com/u/DIGVIJAY5360/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/leetcode-dark.svg" /><img src="./assets/buttons/leetcode-light.svg" alt="LeetCode" height="40" /></picture></a>
@@ -25,7 +25,7 @@
   <a href="https://nyaymitra.resumeiq.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/nyaymitra-dark.svg" /><img src="./assets/cards/nyaymitra-light.svg" alt="NyayMitra: free legal help for India, with certificates, affidavits, stamp duty, notaries and legal aid in 10 Indian languages. HTML, CSS, JavaScript, Cloudflare." width="49%" /></picture></a>
 </p>
 <p>
-  <a href="https://himvoya-travel-planner.onrender.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/himvoya-dark.svg" /><img src="./assets/cards/himvoya-light.svg" alt="Himvoya: India-first travel planner with 106 destination guides, 30 Himalayan treks, live weather and a day-by-day trip planner. React, TypeScript, Express, SQLite." width="49%" /></picture></a>
+  <a href="https://himvoya.resumeiq.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/himvoya-dark.svg" /><img src="./assets/cards/himvoya-light.svg" alt="Himvoya: India-first travel planner with 92 hand-written guides, 30 Himalayan treks, live weather and a day-by-day trip planner. React, TypeScript, Cloudflare D1." width="49%" /></picture></a>
   <a href="https://resume-analyzer.resumeiq.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resumeiq-dark.svg" /><img src="./assets/cards/resumeiq-light.svg" alt="ResumeIQ: resume analyzer and builder with an explainable score, ATS checks, job matching, skill gaps and a learning roadmap. React, TypeScript, Vite, Cloudflare." width="49%" /></picture></a>
 </p>
 <p>
@@ -34,19 +34,18 @@
 </p>
 <p>
   <a href="https://terra-trust.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/terra-trust-dark.svg" /><img src="./assets/cards/terra-trust-light.svg" alt="Terra Trust, Smart India Hackathon 2026: AI-verified land records with khasra search, a map pin and an application tracker, in English and Hindi. React, JavaScript." width="49%" /></picture></a>
-  <a href="https://github.com/digvijay165/java-projects/tree/main/mini-redis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mini-redis-dark.svg" /><img src="./assets/cards/mini-redis-light.svg" alt="mini-redis: a Redis-compatible server in plain Java with one NIO event loop, RESP pipelining, 39 commands and crash-safe persistence. Java 21, NIO, JUnit, Maven." width="49%" /></picture></a>
+  <a href="https://github.com/digvijay165/The-Java-Series/tree/main/mini-redis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mini-redis-dark.svg" /><img src="./assets/cards/mini-redis-light.svg" alt="mini-redis: a Redis-compatible server in plain Java with one NIO event loop, RESP pipelining, 39 commands and crash-safe persistence. Java 21, NIO, JUnit, Maven." width="49%" /></picture></a>
 </p>
 
 <p>
   <sub>Source code:
   <a href="https://github.com/digvijay165/ai-human-assistant">AI Assistant</a>,
   <a href="https://github.com/digvijay165/nyaymitra">NyayMitra</a>,
-  <a href="https://github.com/digvijay165/himvoya-travel-planner">Himvoya</a>,
+  <a href="https://github.com/digvijay165/himvoya">Himvoya</a>,
   <a href="https://github.com/digvijay165/resumeiq">ResumeIQ</a>,
-  <a href="https://github.com/digvijay165/forgeflow">ForgeFlow</a> (<a href="https://github.com/digvijay165/ForgeFlow-Workshop-Billing">v1</a>),
-  <a href="https://github.com/digvijay165/Shelfspace">Shelfspace</a>,
-  <a href="https://github.com/digvijay165/java-projects">mini-redis</a> and the
-  <a href="https://digvijay165.github.io/portfolio/project.html?p=terra-trust">Terra Trust case study</a>.</sub>
+  <a href="https://github.com/digvijay165/forgeflow">ForgeFlow</a>,
+  <a href="https://github.com/digvijay165/Shelfspace">Shelfspace</a> and
+  <a href="https://github.com/digvijay165/The-Java-Series">mini-redis</a>.</sub>
 </p>
 
 <br/>
@@ -54,37 +53,36 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/headers/more-dark.svg" /><img src="./assets/headers/more-light.svg" alt="More projects. Web apps, Python, C++ and DSA." width="100%" /></picture>
 
 <details>
-  <summary><b>Web apps</b>: 7 more live projects</summary>
+  <summary><b>Web apps</b>: 6 more projects</summary>
   <br/>
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **Little Lantern Café** | Café site with menu, map and order-ahead pickup slots, plus a live staff dashboard for orders and sales | [Live](https://little-lantern-cafe.onrender.com), [Code](https://github.com/digvijay165/cafe-website) |
-| **Online Bookstore and Reader** | 541 titles, 246 free classics in an online reader, community publishing with editor review, and two-step verification | [Live](https://online-bookstore-and-reader-platform.onrender.com), [Code](https://github.com/digvijay165/Online-bookstore-and-reader-platform) |
-| **Portfolio** | Multi-page glass portfolio with view transitions, a command menu and live GitHub and LeetCode stats | [Live](https://digvijay165.github.io/portfolio/), [Code](https://github.com/digvijay165/portfolio) |
-| **Mosaic Market** | React storefront with search, filters, favourites and a cart | [Live](https://mosaic-market-alpha.vercel.app/), [Code](https://github.com/digvijay165/mosaic-market) |
+| **Little Lantern Café** | Café site with menu, map and order-ahead pickup slots, plus a live staff dashboard for orders and sales | [Live](https://little-lantern-cafe.resumeiq.workers.dev), [Code](https://github.com/digvijay165/little-lantern-cafe) |
+| **Online Bookstore and Reader** | 628 titles, 333 of them free in an online reader, community publishing with editor review, and two-step verification | [Live](https://bookstore-reader.resumeiq.workers.dev), [Code](https://github.com/digvijay165/bookstore-reader-cloudflare) |
+| **Portfolio** | Multi-page portfolio in plain HTML, CSS and JavaScript, with page transitions and every public repository, filterable by topic | [Live](https://digvijay165.github.io/digvijay-singh-portfolio/), [Code](https://github.com/digvijay165/digvijay-singh-portfolio) |
+| **Mosaic Market** | React storefront with search, filters, favourites and a cart | [Code](https://github.com/digvijay165/mosaic-market) |
 | **Pulse Player** | Browser music player with search, queue and favourites | [Live](https://pulse-player-0rdw.onrender.com/), [Code](https://github.com/digvijay165/pulse-player) |
-| **Rewear** | Wardrobe stylist that builds outfits from clothes you already own | [Live](https://digvijay165.github.io/rewear-wardrobe-stylist/), [Code](https://github.com/digvijay165/rewear-wardrobe-stylist) |
 | **Calcu** | Scientific calculator with history, memory and light and dark themes | [Live](https://calculator-7rgb.onrender.com), [Code](https://github.com/digvijay165/calculator) |
 
 </details>
 
 <details>
-  <summary><b>Python, C++ and DSA</b>: 11 repositories</summary>
+  <summary><b>Python, C++ and DSA</b>: 11 projects</summary>
   <br/>
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **Django REST Blog API** | Blog-post API with login, per-user ownership, search, date filters, ordering and pagination | [Code](https://github.com/digvijay165/django-rest-blog-api) |
-| **Python Chat App** | Two-window desktop chat over TCP sockets, with a background listener thread and a Tkinter UI | [Code](https://github.com/digvijay165/python-chat-app) |
-| **OpenCV Practicals** | 12 computer-vision practicals, from resizing an image to Canny edge detection and webcam capture | [Code](https://github.com/digvijay165/opencv-practicals) |
-| **Selenium Automation** | Scripts that drive Chrome: a Google search, an Amazon product search and a Wikipedia walk | [Code](https://github.com/digvijay165/selenium-automation) |
-| **Web Scraper** | Scrapes book titles, prices and covers and compares each price to a target | [Code](https://github.com/digvijay165/python-web-scraper) |
-| **Python + PostgreSQL** | Creating a database, a table and records with psycopg2 and parameterized queries | [Code](https://github.com/digvijay165/python-postgresql) |
-| **Flask Registration Form** | Fill in a form and see your details on a confirmation page | [Code](https://github.com/digvijay165/flask-registration-form) |
-| **Tkinter Calculator** | Desktop calculator with a real window and clickable buttons | [Code](https://github.com/digvijay165/tkinter-calculator) |
-| **Python Basics** | Ten small programs: input, if/else, loops, functions, files, dictionaries and slicing | [Code](https://github.com/digvijay165/python-basics) |
-| **C++ Assignments** | 24 programs on classes, overloading, inheritance, exceptions, file handling, pointers and the STL | [Code](https://github.com/digvijay165/cpp-assignments) |
+| **Django REST Blog API** | Blog-post API with login, per-user ownership, search, date filters, ordering and pagination | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/05-django-rest-blog-api) |
+| **Python Chat App** | Two-window desktop chat over TCP sockets, with a background listener thread and a Tkinter UI | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/09-python-chat-app) |
+| **OpenCV Practicals** | 12 computer-vision practicals, from resizing an image to Canny edge detection and webcam capture | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/07-opencv-practicals) |
+| **Selenium Automation** | Scripts that drive Chrome: a Google search, an Amazon product search and a Wikipedia walk | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/08-selenium-automation) |
+| **Web Scraper** | Scrapes book titles, prices and covers and compares each price to a target | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/06-python-web-scraper) |
+| **Python + PostgreSQL** | Creating a database, a table and records with psycopg2 and parameterized queries | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/03-python-postgresql) |
+| **Flask Registration Form** | Fill in a form and see your details on a confirmation page | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/04-flask-registration-form) |
+| **Tkinter Calculator** | Desktop calculator with a real window and clickable buttons | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/02-tkinter-calculator) |
+| **Python Basics** | Ten small programs: input, if/else, loops, functions, files, dictionaries and slicing | [Code](https://github.com/digvijay165/The-Python-Series/tree/main/01-python-basics) |
+| **C++ Assignments** | 24 programs on classes, overloading, inheritance, exceptions, file handling, pointers and the STL | [Code](https://github.com/digvijay165/The-CPP-Series) |
 | **LeetCode** | My DSA solutions, synced automatically from LeetCode | [Profile](https://leetcode.com/u/DIGVIJAY5360/), [Code](https://github.com/digvijay165/LeetCode) |
 
 </details>
