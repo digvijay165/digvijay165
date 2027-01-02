@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 534" width="1200" height="534" role="img" aria-label="GitHub activity for digvijay165: 443 contributions, last year, 380 commits, last year, 2 pull requests merged, 57 LeetCode solved. Top languages: TypeScript 31%, JavaScript 29%, HTML 15%, CSS 14%, Python 5%, Java 5%, Other 2%." font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif">
+  <rect x="1" y="1" width="1198" height="532" rx="16" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="48" y="80" font-size="44" font-weight="700" fill="#1f2328">443</text>
+  <text x="48" y="112" font-size="20" fill="#59636e">contributions, last year</text>
+  <text x="330" y="80" font-size="44" font-weight="700" fill="#1f2328">380</text>
+  <text x="330" y="112" font-size="20" fill="#59636e">commits, last year</text>
+  <text x="612" y="80" font-size="44" font-weight="700" fill="#1f2328">2</text>
+  <text x="612" y="112" font-size="20" fill="#59636e">pull requests merged</text>
+  <text x="894" y="80" font-size="44" font-weight="700" fill="#1f2328">57</text>
+  <text x="894" y="112" font-size="20" fill="#59636e">LeetCode solved</text>
+  <path d="M48 144H1152" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="48" y="190" font-size="21" font-weight="600" fill="#1f2328">Recently pushed</text>
+  <text x="48" y="232" font-size="20" fill="#1f2328">digvijay-singh-portfolio</text>
+  <text x="610" y="232" text-anchor="end" font-size="18" fill="#59636e">5 days ago</text>
+  <text x="48" y="272" font-size="20" fill="#1f2328">bookstore-reader-cloudflare</text>
+  <text x="610" y="272" text-anchor="end" font-size="18" fill="#59636e">7 days ago</text>
+  <text x="48" y="312" font-size="20" fill="#1f2328">freelance-portfolio</text>
+  <text x="610" y="312" text-anchor="end" font-size="18" fill="#59636e">7 days ago</text>
+  <text x="48" y="352" font-size="20" fill="#1f2328">The-Java-Series</text>
+  <text x="610" y="352" text-anchor="end" font-size="18" fill="#59636e">14 days ago</text>
+  <text x="48" y="392" font-size="20" fill="#1f2328">The-CPP-Series</text>
+  <text x="610" y="392" text-anchor="end" font-size="18" fill="#59636e">14 days ago</text>
+  <text x="48" y="432" font-size="20" fill="#1f2328">The-Python-Series</text>
+  <text x="610" y="432" text-anchor="end" font-size="18" fill="#59636e">14 days ago</text>
+  <text x="680" y="190" font-size="21" font-weight="600" fill="#1f2328">Languages, by share of code</text>
+  <text x="680" y="232" font-size="20" fill="#1f2328">TypeScript</text>
+  <rect x="830" y="221" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="221" width="71.0" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="232" text-anchor="end" font-size="18" fill="#59636e">30.9%</text>
+  <text x="680" y="272" font-size="20" fill="#1f2328">JavaScript</text>
+  <rect x="830" y="261" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="261" width="66.0" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="272" text-anchor="end" font-size="18" fill="#59636e">28.7%</text>
+  <text x="680" y="312" font-size="20" fill="#1f2328">HTML</text>
+  <rect x="830" y="301" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="301" width="35.3" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="312" text-anchor="end" font-size="18" fill="#59636e">15.3%</text>
+  <text x="680" y="352" font-size="20" fill="#1f2328">CSS</text>
+  <rect x="830" y="341" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="341" width="31.3" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="352" text-anchor="end" font-size="18" fill="#59636e">13.6%</text>
+  <text x="680" y="392" font-size="20" fill="#1f2328">Python</text>
+  <rect x="830" y="381" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="381" width="11.6" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="392" text-anchor="end" font-size="18" fill="#59636e">5.1%</text>
+  <text x="680" y="432" font-size="20" fill="#1f2328">Java</text>
+  <rect x="830" y="421" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="421" width="11.4" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="432" text-anchor="end" font-size="18" fill="#59636e">5.0%</text>
+  <text x="680" y="472" font-size="20" fill="#1f2328">Other</text>
+  <rect x="830" y="461" width="230" height="8" rx="4" fill="#d1d9e0"/>
+  <rect x="830" y="461" width="8.0" height="8" rx="4" fill="#0969da"/>
+  <text x="1152" y="472" text-anchor="end" font-size="18" fill="#59636e">1.5%</text>
+</svg>
